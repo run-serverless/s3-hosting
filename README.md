@@ -49,6 +49,16 @@ Do this when the CLI shows:
 Creating CloudFormation stack (2/4)
 ```
 
+### Hosting mutliple websites
+
+If you want to host multiple websites on the same AWS account then pass a unique `--stage` parameter to the deploy
+command. This will create a unique CloudFront distribution for each website. By default the stage is set to `live`
+which creates a CloudFront distirbution called `s3-hosting-live`.
+
+```bash
+npx serverless deploy --param="domain=<domain-name>" --stage <stage-name>
+```
+
 ### Remove Infrastructure
 
 ```bash
