@@ -5,7 +5,7 @@ custom:
 
 provider:
   name: aws
-  runtime: nodejs20.x
+  runtime: nodejs26.x
   region: ${opt:region, 'us-east-1'}
   stage: ${opt:stage, 'live'}
   deploymentBucket:

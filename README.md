@@ -13,6 +13,7 @@ Domain name must be registered and managed in Route 53.
 
 ## Prerequisites
 
+- Node 26 or greater
 - AWS account
 - Domain name registered in Route 53 with a Hosted Zone
 - AWS CLI installed and configured with credentials
@@ -51,7 +52,7 @@ Creating CloudFormation stack (2/4)
 ### Remove Infrastructure
 
 ```bash
-serverless remove
+npx serverless remove
 ```
 
 **Warning:** This will remove all resources created by the project and take down your website.
